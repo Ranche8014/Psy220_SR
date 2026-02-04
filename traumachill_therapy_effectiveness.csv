@@ -1,0 +1,181 @@
+client_id,therapy_approach,sessions_attended,anxiety_score_pre,anxiety_score_post,client_satisfaction,dropped_out,depression_pre,depression_post,primary_diagnosis,medication_status,treatment_format
+T0001,Psychodynamic,7,12.3,8.3,7.6,No,11.6,5.0,PTSD,None,Individual
+T0002,CBT,11,17.8,13.7,3.2,No,18.1,12.0,Generalized Anxiety Disorder,SSRI,Hybrid
+T0003,Psychodynamic,20,25.2,19.4,4.8,No,28.8,20.5,Adjustment Disorder,SSRI,Group
+T0004,Humanistic,14,25.3,,7.0,Yes,17.4,16.8,Generalized Anxiety Disorder,SSRI,Group
+T0005,Humanistic,13,35.5,,6.6,Yes,16.9,4.0,Generalized Anxiety Disorder,SSRI,Group
+T0006,Humanistic,6,16.6,13.7,7.4,No,19.5,12.2,Major Depressive Disorder,SSRI,Individual
+T0007,CBT,8,29.0,26.1,6.4,No,21.6,11.2,Generalized Anxiety Disorder,SSRI,Individual
+T0008,Humanistic,8,24.2,15.8,9.9,No,21.6,14.2,Major Depressive Disorder,None,Individual
+T0009,Humanistic,8,12.2,,3.7,Yes,16.5,14.0,Adjustment Disorder,SNRI,Group
+T0010,CBT,10,18.7,13.3,7.7,No,25.6,21.0,Adjustment Disorder,SSRI,Individual
+T0011,Psychodynamic,11,23.6,19.3,8.7,No,23.1,30.2,Major Depressive Disorder,None,Individual
+T0012,CBT,10,11.8,0.8,8.3,No,14.4,7.5,Major Depressive Disorder,SNRI,Hybrid
+T0013,Humanistic,9,9.6,7.1,8.7,No,31.4,25.7,Major Depressive Disorder,SSRI,Group
+T0014,CBT,13,11.4,6.3,8.7,No,11.4,0.6,Adjustment Disorder,None,Hybrid
+T0015,Psychodynamic,10,23.6,18.7,6.4,No,26.6,27.6,PTSD,None,Individual
+T0016,Behavioral,4,19.1,17.5,5.4,No,21.6,15.9,Major Depressive Disorder,None,Group
+T0017,Humanistic,12,18.3,14.0,4.1,No,28.4,23.6,Major Depressive Disorder,SNRI,Group
+T0018,Behavioral,11,18.5,6.6,6.6,No,10.6,9.6,Adjustment Disorder,None,Hybrid
+T0019,Behavioral,4,13.5,9.1,6.0,No,20.4,20.3,Generalized Anxiety Disorder,SSRI,Hybrid
+T0020,CBT,9,19.3,13.3,9.1,No,13.7,12.4,Generalized Anxiety Disorder,SSRI,Individual
+T0021,Humanistic,15,11.1,8.3,6.9,No,2.1,0.0,Generalized Anxiety Disorder,None,Hybrid
+T0022,Psychodynamic,6,29.1,20.8,5.8,No,20.9,11.0,Adjustment Disorder,SSRI,Individual
+T0023,Behavioral,6,32.2,22.7,5.3,No,27.2,26.9,Generalized Anxiety Disorder,SSRI,Group
+T0024,CBT,10,8.0,0.2,10.0,No,31.0,25.6,Adjustment Disorder,SSRI,Hybrid
+T0025,Behavioral,15,19.2,,7.2,Yes,32.8,24.9,Adjustment Disorder,SNRI,Individual
+T0026,Humanistic,21,19.6,14.0,6.1,No,27.7,20.4,Adjustment Disorder,Other,Group
+T0027,Humanistic,15,21.0,15.1,7.6,No,31.7,31.8,Adjustment Disorder,None,Hybrid
+T0028,CBT,17,28.0,23.1,10.0,No,28.6,25.0,Generalized Anxiety Disorder,SSRI,Group
+T0029,CBT,14,19.2,15.9,6.6,No,10.7,10.4,Generalized Anxiety Disorder,None,Group
+T0030,Humanistic,9,21.5,22.4,8.5,No,25.7,15.6,Generalized Anxiety Disorder,SNRI,Group
+T0031,CBT,15,39.9,32.0,9.1,No,31.0,14.6,Major Depressive Disorder,None,Group
+T0032,Humanistic,12,21.3,21.2,4.4,No,14.9,9.1,Major Depressive Disorder,SSRI,Hybrid
+T0033,CBT,14,32.6,27.5,6.2,No,28.5,31.1,Generalized Anxiety Disorder,SSRI,Group
+T0034,Humanistic,7,25.0,22.4,9.1,No,10.5,1.2,Adjustment Disorder,SSRI,Individual
+T0035,CBT,14,18.7,9.4,6.1,No,21.4,9.2,Adjustment Disorder,SSRI,Individual
+T0036,Humanistic,11,17.7,15.5,8.1,No,21.7,9.7,Generalized Anxiety Disorder,SSRI,Individual
+T0037,Humanistic,13,22.0,14.6,6.2,No,23.3,16.6,Generalized Anxiety Disorder,SSRI,Hybrid
+T0038,CBT,12,15.2,6.6,6.5,No,32.4,24.3,Adjustment Disorder,None,Group
+T0039,CBT,11,16.8,14.1,6.3,No,19.1,12.7,Adjustment Disorder,SNRI,Group
+T0040,CBT,14,19.5,9.8,8.2,No,8.8,0.0,Generalized Anxiety Disorder,SNRI,Hybrid
+T0041,Psychodynamic,10,23.8,,7.7,Yes,31.2,21.4,Adjustment Disorder,None,Hybrid
+T0042,Psychodynamic,4,33.0,31.4,7.6,No,10.1,7.2,PTSD,SSRI,Individual
+T0043,Humanistic,3,19.1,18.1,10.0,No,32.2,28.5,Generalized Anxiety Disorder,None,Group
+T0044,Psychodynamic,13,24.8,19.5,10.0,No,26.8,22.2,PTSD,None,Individual
+T0045,Psychodynamic,10,12.2,8.9,4.2,No,22.1,17.0,Major Depressive Disorder,None,Hybrid
+T0046,Psychodynamic,3,28.4,28.0,6.7,No,13.4,6.6,Adjustment Disorder,SSRI,Individual
+T0047,CBT,13,11.7,7.5,10.0,No,21.3,10.8,Major Depressive Disorder,SNRI,Individual
+T0048,CBT,12,26.8,20.4,6.3,No,11.8,11.0,Major Depressive Disorder,None,Individual
+T0049,Behavioral,10,21.5,17.0,10.0,No,33.2,23.5,Major Depressive Disorder,Other,Group
+T0050,Behavioral,13,21.3,14.0,6.5,No,20.9,15.7,Major Depressive Disorder,None,Hybrid
+T0051,CBT,19,20.2,12.3,6.8,No,20.4,25.8,Adjustment Disorder,SNRI,Group
+T0052,Psychodynamic,18,14.2,7.5,8.8,No,5.9,1.5,Major Depressive Disorder,Other,Individual
+T0053,Behavioral,13,14.5,7.1,7.1,No,8.9,4.0,Major Depressive Disorder,SNRI,Individual
+T0054,Psychodynamic,12,27.0,18.0,8.2,No,16.3,8.1,Major Depressive Disorder,None,Individual
+T0055,CBT,13,22.1,11.7,9.7,No,23.8,15.4,Major Depressive Disorder,None,Hybrid
+T0056,CBT,14,20.2,9.9,8.4,No,17.5,11.5,PTSD,SSRI,Group
+T0057,Psychodynamic,11,24.7,17.5,7.6,No,15.5,12.8,PTSD,SSRI,Group
+T0058,Behavioral,13,22.6,11.0,9.9,No,4.5,0.0,Major Depressive Disorder,None,Group
+T0059,Humanistic,4,17.2,14.0,8.8,No,22.0,18.7,Adjustment Disorder,SNRI,Individual
+T0060,CBT,12,36.8,29.9,6.0,No,14.5,13.3,Major Depressive Disorder,None,Individual
+T0061,CBT,14,26.4,13.7,10.0,No,18.5,15.0,Major Depressive Disorder,SSRI,Individual
+T0062,Humanistic,10,22.8,26.9,8.4,No,22.5,18.7,Adjustment Disorder,None,Individual
+T0063,Behavioral,12,18.9,14.0,6.9,No,14.0,8.5,Major Depressive Disorder,SSRI,Hybrid
+T0064,Humanistic,6,27.7,21.7,4.2,No,22.7,18.4,Major Depressive Disorder,SSRI,Group
+T0065,Humanistic,6,17.3,12.0,5.2,No,7.8,3.2,Major Depressive Disorder,SSRI,Individual
+T0066,CBT,13,16.8,3.3,9.9,No,28.9,20.0,Major Depressive Disorder,SSRI,Group
+T0067,Behavioral,8,32.2,27.4,10.0,No,22.0,12.8,Major Depressive Disorder,None,Group
+T0068,Humanistic,3,22.2,21.6,7.5,No,16.2,8.1,Major Depressive Disorder,None,Individual
+T0069,CBT,6,17.4,13.8,4.4,No,29.4,24.7,Generalized Anxiety Disorder,None,Individual
+T0070,Humanistic,7,22.0,,5.7,Yes,21.8,18.4,Generalized Anxiety Disorder,SSRI,Hybrid
+T0071,CBT,16,27.1,15.6,4.6,No,15.3,10.3,Major Depressive Disorder,SSRI,Group
+T0072,CBT,13,25.7,14.9,4.5,No,8.4,2.9,Generalized Anxiety Disorder,SSRI,Individual
+T0073,CBT,8,27.8,23.0,10.0,No,30.2,20.8,Major Depressive Disorder,None,Group
+T0074,CBT,9,14.5,8.5,10.0,No,32.9,28.1,Generalized Anxiety Disorder,None,Group
+T0075,CBT,19,27.7,21.7,5.4,No,31.1,29.9,Generalized Anxiety Disorder,None,Individual
+T0076,Psychodynamic,17,20.9,,7.4,Yes,15.7,13.1,Adjustment Disorder,SNRI,Individual
+T0077,Psychodynamic,6,22.5,16.1,5.3,No,25.0,11.9,PTSD,SNRI,Hybrid
+T0078,Psychodynamic,18,29.3,18.3,7.4,No,11.7,9.4,Generalized Anxiety Disorder,SNRI,Group
+T0079,CBT,12,26.2,22.2,9.8,No,16.8,15.9,PTSD,Other,Group
+T0080,CBT,16,24.1,,8.9,Yes,8.3,3.4,PTSD,Other,Individual
+T0081,Humanistic,11,10.1,7.0,8.7,No,18.1,5.1,Major Depressive Disorder,SSRI,Individual
+T0082,Psychodynamic,18,21.7,12.8,7.1,No,22.5,16.2,Generalized Anxiety Disorder,SSRI,Hybrid
+T0083,CBT,6,17.3,13.9,9.2,No,40.4,33.2,Major Depressive Disorder,SNRI,Individual
+T0084,Behavioral,11,26.3,26.4,8.2,No,18.7,19.0,Adjustment Disorder,SSRI,Hybrid
+T0085,Humanistic,18,27.9,19.6,8.0,No,14.9,14.9,Adjustment Disorder,SNRI,Individual
+T0086,Behavioral,1,20.2,18.3,7.0,No,21.2,15.2,PTSD,None,Group
+T0087,Psychodynamic,12,18.0,13.6,7.9,No,10.4,6.2,Major Depressive Disorder,SSRI,Individual
+T0088,CBT,10,31.3,24.6,7.7,No,12.9,5.4,Generalized Anxiety Disorder,SSRI,Hybrid
+T0089,Humanistic,15,18.4,12.6,6.5,No,25.2,23.6,Generalized Anxiety Disorder,SSRI,Individual
+T0090,CBT,17,14.8,6.3,6.0,No,17.1,6.9,Adjustment Disorder,SSRI,Individual
+T0091,Psychodynamic,16,17.0,15.6,5.8,No,32.3,20.9,Generalized Anxiety Disorder,SSRI,Individual
+T0092,CBT,13,18.7,10.9,5.7,No,22.6,22.8,Generalized Anxiety Disorder,SSRI,Group
+T0093,Behavioral,12,16.8,16.7,6.9,No,23.5,16.5,Major Depressive Disorder,Other,Group
+T0094,CBT,10,27.1,19.4,6.6,No,19.4,14.6,PTSD,None,Group
+T0095,Behavioral,13,8.8,0.0,6.2,No,27.5,15.7,Major Depressive Disorder,None,Individual
+T0096,Behavioral,19,16.7,13.3,6.1,No,14.7,7.8,Generalized Anxiety Disorder,SSRI,Individual
+T0097,Psychodynamic,8,21.7,16.8,7.9,No,16.2,6.4,Major Depressive Disorder,None,Group
+T0098,Humanistic,10,23.3,,9.6,Yes,3.2,0.0,Major Depressive Disorder,None,Hybrid
+T0099,Humanistic,12,32.2,29.4,7.4,No,25.3,18.1,Generalized Anxiety Disorder,None,Individual
+T0100,Humanistic,17,31.3,,7.3,Yes,22.8,8.3,Major Depressive Disorder,SSRI,Individual
+T0101,Psychodynamic,13,12.4,14.9,5.9,No,10.0,0.0,Generalized Anxiety Disorder,SSRI,Individual
+T0102,Humanistic,17,10.6,2.2,7.0,No,33.9,34.6,Adjustment Disorder,Other,Individual
+T0103,Psychodynamic,17,22.1,15.8,9.3,No,16.3,8.8,Adjustment Disorder,SSRI,Individual
+T0104,Behavioral,15,18.0,12.4,8.9,No,3.0,0.0,Generalized Anxiety Disorder,SSRI,Group
+T0105,Psychodynamic,7,14.8,8.3,8.9,No,17.9,16.2,Generalized Anxiety Disorder,SSRI,Individual
+T0106,Psychodynamic,20,22.1,,8.9,Yes,18.8,15.9,Generalized Anxiety Disorder,None,Hybrid
+T0107,Humanistic,19,23.4,16.3,8.1,No,10.1,3.3,Generalized Anxiety Disorder,SNRI,Individual
+T0108,Behavioral,12,17.0,7.0,7.8,No,35.2,25.3,Major Depressive Disorder,None,Group
+T0109,Psychodynamic,5,18.3,19.4,7.8,No,19.9,11.8,Major Depressive Disorder,SSRI,Group
+T0110,CBT,4,17.4,11.6,6.5,No,34.0,29.7,Generalized Anxiety Disorder,None,Individual
+T0111,Psychodynamic,13,19.5,14.7,7.5,No,23.8,22.1,Major Depressive Disorder,SSRI,Individual
+T0112,Behavioral,8,25.2,23.0,7.5,No,14.8,17.1,Major Depressive Disorder,None,Individual
+T0113,Humanistic,3,15.5,19.2,8.4,No,19.9,7.7,Generalized Anxiety Disorder,SSRI,Hybrid
+T0114,Humanistic,4,18.2,14.4,7.6,No,4.2,0.4,PTSD,None,Individual
+T0115,CBT,10,19.6,11.7,10.0,No,12.3,9.8,Major Depressive Disorder,SSRI,Hybrid
+T0116,Psychodynamic,13,22.0,13.0,5.5,No,31.2,23.9,Generalized Anxiety Disorder,None,Individual
+T0117,Humanistic,19,23.7,14.6,8.6,No,17.5,11.8,Generalized Anxiety Disorder,None,Group
+T0118,Behavioral,14,34.3,30.4,7.1,No,14.4,8.4,Major Depressive Disorder,SSRI,Individual
+T0119,CBT,10,25.4,16.3,7.2,No,24.9,16.2,Adjustment Disorder,SSRI,Individual
+T0120,Behavioral,14,25.6,15.7,5.9,No,19.6,15.5,Adjustment Disorder,SSRI,Group
+T0121,Psychodynamic,13,20.4,,9.0,Yes,11.5,9.7,PTSD,SSRI,Hybrid
+T0122,CBT,16,16.1,,8.2,Yes,18.0,12.6,Adjustment Disorder,SSRI,Individual
+T0123,CBT,12,18.8,15.4,8.5,No,25.2,18.9,Adjustment Disorder,None,Group
+T0124,CBT,17,17.7,6.3,7.5,No,23.7,22.0,Generalized Anxiety Disorder,SNRI,Individual
+T0125,Psychodynamic,16,24.4,,6.9,Yes,18.6,17.0,Generalized Anxiety Disorder,None,Individual
+T0126,CBT,12,12.1,4.6,7.1,No,28.1,26.3,Generalized Anxiety Disorder,None,Hybrid
+T0127,CBT,11,25.6,21.5,7.9,No,14.0,4.7,Major Depressive Disorder,None,Hybrid
+T0128,Humanistic,17,21.3,19.1,4.2,No,24.4,12.8,Major Depressive Disorder,SSRI,Hybrid
+T0129,CBT,8,26.4,26.6,8.6,No,33.1,22.0,Major Depressive Disorder,None,Hybrid
+T0130,CBT,4,17.7,14.3,10.0,No,24.9,22.6,Generalized Anxiety Disorder,SSRI,Hybrid
+T0131,Psychodynamic,4,16.6,17.1,8.2,No,17.4,14.2,Generalized Anxiety Disorder,Other,Group
+T0132,Psychodynamic,8,19.6,15.4,7.0,No,30.1,29.2,Major Depressive Disorder,SSRI,Individual
+T0133,Humanistic,15,19.4,9.7,7.1,No,24.6,11.2,Adjustment Disorder,None,Individual
+T0134,Psychodynamic,10,26.8,21.8,8.5,No,34.3,30.2,Adjustment Disorder,None,Individual
+T0135,Humanistic,13,26.8,16.9,7.0,No,21.9,16.0,Major Depressive Disorder,SSRI,Individual
+T0136,Humanistic,10,33.4,32.7,8.8,No,18.5,14.4,Adjustment Disorder,SSRI,Group
+T0137,CBT,10,19.0,17.1,6.9,No,25.1,18.4,Major Depressive Disorder,SSRI,Hybrid
+T0138,CBT,7,1.9,0.0,9.9,No,19.0,17.2,Generalized Anxiety Disorder,SSRI,Group
+T0139,Psychodynamic,12,19.5,,10.0,Yes,21.8,18.2,Major Depressive Disorder,None,Group
+T0140,Psychodynamic,11,23.4,11.0,6.9,No,22.0,19.7,Generalized Anxiety Disorder,None,Individual
+T0141,Humanistic,14,26.3,,7.3,Yes,8.9,12.4,Major Depressive Disorder,SNRI,Hybrid
+T0142,Psychodynamic,13,23.8,16.8,7.4,No,22.5,15.5,Adjustment Disorder,None,Individual
+T0143,Psychodynamic,11,19.0,16.2,7.4,No,20.9,11.9,Generalized Anxiety Disorder,None,Group
+T0144,CBT,4,32.3,28.9,5.7,No,18.1,8.2,PTSD,None,Hybrid
+T0145,CBT,17,15.8,12.1,5.5,No,14.0,1.7,Major Depressive Disorder,Other,Individual
+T0146,Psychodynamic,12,20.4,12.9,9.4,No,15.8,6.0,Generalized Anxiety Disorder,SSRI,Individual
+T0147,Psychodynamic,12,15.5,10.6,9.1,No,26.5,20.8,Generalized Anxiety Disorder,None,Group
+T0148,Psychodynamic,20,22.1,12.1,9.1,No,29.9,21.8,Generalized Anxiety Disorder,SNRI,Group
+T0149,CBT,17,31.5,23.8,7.1,No,24.5,20.6,Adjustment Disorder,None,Hybrid
+T0150,Humanistic,14,21.2,22.1,10.0,No,27.1,18.0,Generalized Anxiety Disorder,None,Individual
+T0151,Behavioral,12,21.2,12.6,7.2,No,21.5,16.6,Adjustment Disorder,None,Group
+T0152,CBT,12,11.8,11.5,8.6,No,6.8,10.1,Major Depressive Disorder,None,Individual
+T0153,Psychodynamic,13,20.3,20.3,5.2,No,12.3,6.4,Major Depressive Disorder,SSRI,Individual
+T0154,Behavioral,14,28.9,25.5,6.8,No,27.0,20.7,Adjustment Disorder,SSRI,Individual
+T0155,CBT,21,20.5,14.8,7.0,No,12.8,11.5,Generalized Anxiety Disorder,SSRI,Individual
+T0156,Psychodynamic,24,20.1,8.2,7.3,No,16.3,8.4,Major Depressive Disorder,None,Individual
+T0157,CBT,13,28.6,22.9,5.1,No,16.5,5.7,Generalized Anxiety Disorder,None,Individual
+T0158,Humanistic,1,20.1,15.4,8.5,No,29.7,28.3,Generalized Anxiety Disorder,SNRI,Hybrid
+T0159,CBT,7,29.8,26.6,8.8,No,29.0,20.0,Major Depressive Disorder,SNRI,Hybrid
+T0160,Behavioral,21,14.3,5.7,6.0,No,11.3,1.8,Major Depressive Disorder,SSRI,Group
+T0161,Humanistic,16,26.1,19.7,5.6,No,17.9,15.7,PTSD,SSRI,Individual
+T0162,Humanistic,14,31.9,25.4,6.2,No,14.9,10.7,Major Depressive Disorder,Other,Individual
+T0163,Humanistic,11,28.0,25.6,8.2,No,25.5,23.9,Major Depressive Disorder,None,Individual
+T0164,Psychodynamic,6,10.8,,6.4,Yes,12.8,9.1,Generalized Anxiety Disorder,None,Hybrid
+T0165,Psychodynamic,20,18.2,12.0,7.2,No,31.5,25.7,PTSD,None,Hybrid
+T0166,Behavioral,8,20.5,20.7,5.5,No,22.0,11.3,Major Depressive Disorder,SSRI,Hybrid
+T0167,Behavioral,16,28.1,21.8,10.0,No,20.5,17.1,Major Depressive Disorder,None,Group
+T0168,Psychodynamic,5,14.0,11.8,7.5,No,27.5,27.7,Major Depressive Disorder,SSRI,Group
+T0169,Behavioral,11,15.9,9.0,9.0,No,7.4,13.9,Adjustment Disorder,None,Group
+T0170,Psychodynamic,17,12.4,5.9,8.2,No,22.7,19.4,Generalized Anxiety Disorder,None,Individual
+T0171,Psychodynamic,11,17.0,,7.3,Yes,25.3,24.5,Major Depressive Disorder,Other,Group
+T0172,Psychodynamic,10,14.5,9.8,7.3,No,21.7,15.0,Generalized Anxiety Disorder,None,Individual
+T0173,CBT,12,31.6,27.2,6.0,No,29.3,22.3,PTSD,SSRI,Individual
+T0174,CBT,5,18.1,13.7,6.5,No,27.1,27.5,PTSD,SSRI,Individual
+T0175,CBT,4,26.1,20.1,5.6,No,27.5,20.1,Generalized Anxiety Disorder,SSRI,Individual
+T0176,Psychodynamic,16,22.1,21.1,5.6,No,28.7,23.5,Major Depressive Disorder,Other,Individual
+T0177,CBT,10,22.0,18.5,10.0,No,13.9,9.0,Generalized Anxiety Disorder,SSRI,Individual
+T0178,Psychodynamic,16,18.5,14.4,7.8,No,24.9,21.0,Generalized Anxiety Disorder,None,Individual
+T0179,Behavioral,18,26.6,18.5,9.5,No,12.3,2.4,PTSD,None,Individual
+T0180,CBT,18,22.9,13.9,5.9,No,31.2,22.9,Major Depressive Disorder,SSRI,Hybrid

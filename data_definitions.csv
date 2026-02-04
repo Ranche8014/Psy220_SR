@@ -1,0 +1,13 @@
+variable,type,description,units_levels,notes
+species_id,string,Unique identifier for each species record.,"Format: SP0001, SP0002, ...","Not a taxonomic code, just an ID for this class dataset."
+taxa_group,categorical,Broad taxonomic group for the species.,"Mammal, Bird, Reptile, Amphibian, Fish",
+habitat_type,categorical,Primary habitat type associated with the species.,"Forest, Grassland, Freshwater, Marine, Desert, Wetland",Simplifiedâ€”many real species occupy multiple habitats.
+region,categorical,Primary world region where the species is recorded.,"Africa, Asia, Europe, North America, South America, Oceania","Simplified, real distributions can span multiple regions."
+iucn_status,ordinal categorical,Conservation status category (higher = more threatened).,"Least Concern, Near Threatened, Vulnerable, Endangered, Critically Endangered","Modeled after IUCN categories, but this is simulated data."
+estimated_population,numeric,Estimated number of individuals (population size).,Count of individuals; may include missing values,Population estimates are uncertain in real conservation work.
+human_threat_index,ordinal categorical,Overall level of human-driven threat pressure.,"Low, Medium, High","Composite placeholder for habitat loss, hunting, pollution, etc."
+population_trend_5yr,categorical,Population trend over the last 5 years.,"Increasing, Stable, Decreasing",Simplified trend indicator.
+avg_body_mass_kg,continuous,body mass measured in kilograms,,
+home_range_km2,continuous,,,
+habitat_quality_index,continous,,"0-100, higher is better habitat quality",
+distance_to_protected_area_km,continuous,,0-250 kilometers,"continuous; 0Ð250 km, right-skewed"
